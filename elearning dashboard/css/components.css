@@ -1,0 +1,25 @@
+.card {
+    padding: 25px;
+    border-radius: 10px;
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+}
+
+.btn {
+    padding: 8px 16px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.large-btn {
+    padding: 12px 24px;
+}
+
+.badge {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
